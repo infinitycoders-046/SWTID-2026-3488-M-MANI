@@ -1,0 +1,2020 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1210.1815                               -->
+<workbook original-version='18.1' source-build='2025.3.1 (20253.25.1210.1815)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorkbookOptimizerRuleConfig />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='heart_new2 (demo)' inline='true' name='federated.1yuiv531e28fle1b2pxv218h4iyn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='mysql.1pv6euh0vwr45y0zk6ek91mlrrt2'>
+            <connection class='mysql' dbname='demo' odbc-native-protocol='' one-time-sql='' port='3306' server='localhost' source-charset='' username='root' />
+          </named-connection>
+        </named-connections>
+        <relation connection='mysql.1pv6euh0vwr45y0zk6ek91mlrrt2' name='heart_new2' table='[heart_new2]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>HeartDisease</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[HeartDisease]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>HeartDisease</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BMI</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BMI]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>BMI</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Smoking</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Smoking]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Smoking</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AlcoholDrinking</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AlcoholDrinking]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>AlcoholDrinking</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stroke</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Stroke]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Stroke</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhysicalHealth</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[PhysicalHealth]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>PhysicalHealth</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MentalHealth</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[MentalHealth]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>MentalHealth</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DiffWalking</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[DiffWalking]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>DiffWalking</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sex</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sex]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Sex</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AgeCategory</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AgeCategory]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>AgeCategory</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Race</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Race]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Race</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Diabetic</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Diabetic]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Diabetic</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhysicalActivity</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PhysicalActivity]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>PhysicalActivity</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GenHealth</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[GenHealth]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>GenHealth</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SleepTime</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[SleepTime]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>SleepTime</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Asthma</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Asthma]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>Asthma</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>KidneyDisease</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[KidneyDisease]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>KidneyDisease</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SkinCancer</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[SkinCancer]</local-name>
+            <parent-name>[heart_new2]</parent-name>
+            <remote-alias>SkinCancer</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='280' flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[heart_new2_00B445B99B1047D4A058BC3118B501C2]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Age Category' datatype='string' name='[AgeCategory]' role='dimension' type='nominal' />
+      <column caption='Alcohol Drinking' datatype='string' name='[AlcoholDrinking]' role='dimension' type='nominal' />
+      <column caption='Diff Walking' datatype='string' name='[DiffWalking]' role='dimension' type='nominal' />
+      <column caption='Gen Health' datatype='string' name='[GenHealth]' role='dimension' type='nominal' />
+      <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+      <column caption='Kidney Disease' datatype='string' name='[KidneyDisease]' role='dimension' type='nominal' />
+      <column caption='Mental Health' datatype='integer' name='[MentalHealth]' role='measure' type='quantitative' />
+      <column caption='Physical Activity' datatype='string' name='[PhysicalActivity]' role='dimension' type='nominal' />
+      <column caption='Physical Health' datatype='integer' name='[PhysicalHealth]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+      <column caption='Skin Cancer' datatype='string' name='[SkinCancer]' role='dimension' type='nominal' />
+      <column caption='Sleep Time' datatype='integer' name='[SleepTime]' role='measure' type='quantitative' />
+      <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+      <column-instance column='[AgeCategory]' derivation='None' name='[none:AgeCategory:nk]' pivot='key' type='nominal' />
+      <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+      <group caption='Action (Age Category,Heart Disease,Sex)' hidden='true' name='[Action (Age Category,Heart Disease,Sex)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[AgeCategory]' />
+          <groupfilter function='level-members' level='[HeartDisease]' />
+          <groupfilter function='level-members' level='[Sex]' />
+        </groupfilter>
+      </group>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:AgeCategory:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;60-64&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;18-24&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;40-44&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;80 or older&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;65-69&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;45-49&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;25-29&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;50-54&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;70-74&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;55-59&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;30-34&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;75-79&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;35-39&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:HeartDisease:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;No&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Yes&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='heart_new2' id='heart_new2_00B445B99B1047D4A058BC3118B501C2'>
+            <properties context=''>
+              <relation connection='mysql.1pv6euh0vwr45y0zk6ek91mlrrt2' name='heart_new2' table='[heart_new2]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Age and BMI vs Heart disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Age and BMI vs Heart disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column caption='Age Category' datatype='string' name='[AgeCategory]' role='dimension' type='nominal' />
+            <column datatype='real' name='[BMI]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Diabetic]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[AgeCategory]' derivation='None' name='[none:AgeCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Diabetic]' derivation='None' name='[none:Diabetic:nk]' pivot='key' type='nominal' />
+            <column-instance column='[BMI]' derivation='Sum' name='[sum:BMI:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='on' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' />
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[sum:BMI:qk]' />
+              <text column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk]' />
+              <text column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5DC9BF6D-A387-406A-9FED-B85EB68E6261}' />
+    </worksheet>
+    <worksheet name='Age wise Heart Disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Age wise Heart Disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column caption='Age Category' datatype='string' name='[AgeCategory]' role='dimension' type='nominal' />
+            <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[AgeCategory]' derivation='None' name='[none:AgeCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]</rows>
+        <cols>([federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk] / [federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Sex:nk])</cols>
+      </table>
+      <simple-id uuid='{100A893D-E536-4E0D-B673-E11890B94CD2}' />
+    </worksheet>
+    <worksheet name='Gender wise Heart Disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Gender wise Heart Disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column datatype='real' name='[BMI]' role='measure' type='quantitative' />
+            <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+            <column-instance column='[BMI]' derivation='Sum' name='[sum:BMI:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[sum:BMI:qk]</rows>
+        <cols>[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Sex:nk]</cols>
+      </table>
+      <simple-id uuid='{10CB4902-EB8C-4D9F-929C-E56B77185542}' />
+    </worksheet>
+    <worksheet name='General Health vs Heart Disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>General Health vs Heart Disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column caption='Gen Health' datatype='string' name='[GenHealth]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[GenHealth]' derivation='None' name='[none:GenHealth:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <size column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' />
+              <text column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:GenHealth:nk]' />
+              <text column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' />
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:GenHealth:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{EB5F84BB-C018-4807-BBF8-D323C81DA472}' />
+    </worksheet>
+    <worksheet name='Heart Disease Analysis Dashboard2'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B63EA30C-6757-430A-878C-6B57B61D3E68}' />
+    </worksheet>
+    <worksheet name='Impact of Smoking and alcohol drinking on heart disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Impact of Smoking and alcohol drinking on heart disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column caption='Alcohol Drinking' datatype='string' name='[AlcoholDrinking]' role='dimension' type='nominal' />
+            <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Smoking]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[AlcoholDrinking]' derivation='None' name='[none:AlcoholDrinking:nk]' pivot='key' type='nominal' />
+            <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Smoking]' derivation='None' name='[none:Smoking:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AlcoholDrinking:nk] / [federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Smoking:nk])</rows>
+        <cols>[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]</cols>
+      </table>
+      <simple-id uuid='{2C5863A3-5B6E-49B4-956B-75EDE80B605F}' />
+    </worksheet>
+    <worksheet name='Other Diseases vs Stroke'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Other Diseases vs Stroke</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column datatype='string' name='[Diabetic]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stroke]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[Diabetic]' derivation='None' name='[none:Diabetic:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stroke]' derivation='None' name='[none:Stroke:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Shape' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]</rows>
+        <cols>([federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk] / [federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk])</cols>
+      </table>
+      <simple-id uuid='{7BDE3455-5FF6-4D51-A15A-4656C93D6952}' />
+    </worksheet>
+    <worksheet name='People Suffering from Diabetic and Stroke'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>People Suffering from Diabetic and Stroke</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column datatype='string' name='[Diabetic]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stroke]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[Diabetic]' derivation='None' name='[none:Diabetic:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stroke]' derivation='None' name='[none:Stroke:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk]</rows>
+        <cols>[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]</cols>
+      </table>
+      <simple-id uuid='{9B2735CB-C997-4A72-AACB-FA375FA8F9D2}' />
+    </worksheet>
+    <worksheet name='People got stroke suffering from'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>People got stroke suffering from</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column caption='Age Category' datatype='string' name='[AgeCategory]' role='dimension' type='nominal' />
+            <column datatype='real' name='[BMI]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Diabetic]' role='dimension' type='nominal' />
+            <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stroke]' role='dimension' type='nominal' />
+            <column-instance column='[BMI]' derivation='Avg' name='[avg:BMI:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[AgeCategory]' derivation='None' name='[none:AgeCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Diabetic]' derivation='None' name='[none:Diabetic:nk]' pivot='key' type='nominal' />
+            <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stroke]' derivation='None' name='[none:Stroke:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]'>
+            <groupfilter function='member' level='[none:Stroke:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[avg:BMI:qk]</rows>
+        <cols>([federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk] / ([federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk] / [federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]))</cols>
+      </table>
+      <simple-id uuid='{208827C3-DBA4-4E98-95AA-58D981BB0062}' />
+    </worksheet>
+    <worksheet name='Physical activity vs heart disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Physical activity vs heart disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column datatype='real' name='[BMI]' role='measure' type='quantitative' />
+            <column caption='Heart Disease' datatype='string' name='[HeartDisease]' role='dimension' type='nominal' />
+            <column caption='Physical Activity' datatype='string' name='[PhysicalActivity]' role='dimension' type='nominal' />
+            <column-instance column='[HeartDisease]' derivation='None' name='[none:HeartDisease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PhysicalActivity]' derivation='None' name='[none:PhysicalActivity:nk]' pivot='key' type='nominal' />
+            <column-instance column='[BMI]' derivation='Sum' name='[sum:BMI:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1yuiv531e28fle1b2pxv218h4iyn].[sum:BMI:qk]</rows>
+        <cols>[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:PhysicalActivity:nk]</cols>
+      </table>
+      <simple-id uuid='{647D490C-A8DF-41BD-A35D-15695174681D}' />
+    </worksheet>
+    <worksheet name='Race wise Heart disease'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#3f3f3f' fontname='Inter,SF Pro Display,-apple-system,BlinkMacSystemFont,Open Sans,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif' fontsize='16'>Race wise Heart disease</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='heart_new2 (demo)' name='federated.1yuiv531e28fle1b2pxv218h4iyn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yuiv531e28fle1b2pxv218h4iyn'>
+            <column datatype='string' name='[Race]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' pivot='key' type='quantitative' />
+            <column caption='heart_new2' datatype='table' name='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' role='measure' type='quantitative' />
+            <column-instance column='[Race]' derivation='None' name='[none:Race:nk]' pivot='key' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[heart_new2_00B445B99B1047D4A058BC3118B501C2]' derivation='Count' name='[pcto:cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk:1]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Race:nk]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Race:nk]' />
+              <wedge-size column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[__tableau_internal_object_id__].[cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk]' />
+              <size column='[federated.1yuiv531e28fle1b2pxv218h4iyn].[pcto:cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk:1]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{454D34B3-97A2-4D47-A105-0CCB6FBD8551}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Heart Disease Analysis Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='900' maxwidth='1400' minheight='900' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98222' id='8' param='vert' type-v2='layout-flow' w='98858' x='571' y='889'>
+            <zone h='5556' id='10' type-v2='title' w='98858' x='571' y='889'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='92666' id='5' param='vert' type-v2='layout-flow' w='98858' x='571' y='6445'>
+              <zone h='92666' id='6' type-v2='layout-basic' w='98858' x='571' y='6445'>
+                <zone h='92666' id='9' type-v2='layout-basic' w='98858' x='571' y='6445' />
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='55000' id='11' name='Gender wise Heart Disease' w='36071' x='1000' y='8778' />
+        <zone h='46778' id='12' name='Age wise Heart Disease' w='31786' x='37143' y='14444' />
+        <zone h='41000' id='13' name='People Suffering from Diabetic and Stroke' w='30071' x='69500' y='20111' />
+        <zone h='7111' id='14' name='People Suffering from Diabetic and Stroke' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]' type-v2='color' w='10000' x='58357' y='22333' />
+        <zone h='31556' id='15' name='Impact of Smoking and alcohol drinking on heart disease' w='45071' x='5357' y='63778' />
+        <zone h='37778' id='16' name='Other Diseases vs Stroke' w='45214' x='51571' y='62333' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1'>&lt;Sheet Name&gt;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1600' minheight='1600' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='26' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='25' param='vert' type-v2='layout-flow' w='98858' x='571' y='889'>
+                <zone h='5556' id='10' type-v2='title' w='98858' x='571' y='889'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='55000' id='11' is-fixed='true' name='Gender wise Heart Disease' w='36071' x='1000' y='8778'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46778' id='12' is-fixed='true' name='Age wise Heart Disease' w='31786' x='37143' y='14444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41000' id='13' is-fixed='true' name='People Suffering from Diabetic and Stroke' w='30071' x='69500' y='20111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7111' id='14' name='People Suffering from Diabetic and Stroke' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]' type-v2='color' w='10000' x='58357' y='22333'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37778' id='16' is-fixed='true' name='Other Diseases vs Stroke' w='45214' x='51571' y='62333'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='31556' id='15' is-fixed='true' name='Impact of Smoking and alcohol drinking on heart disease' w='45071' x='5357' y='63778'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{5DBBB91B-51DD-4787-B1BD-B41864AC8DC2}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Heart Disease Analysis Dashboard 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='900' maxwidth='1400' minheight='900' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98222' id='8' param='vert' type-v2='layout-flow' w='98858' x='571' y='889'>
+            <zone h='5556' id='10' type-v2='title' w='98858' x='571' y='889'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='92666' id='5' param='vert' type-v2='layout-flow' w='98858' x='571' y='6445'>
+              <zone h='92666' id='6' type-v2='layout-basic' w='98858' x='571' y='6445'>
+                <zone h='92666' id='9' type-v2='layout-basic' w='98858' x='571' y='6445' />
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='39111' id='13' name='Race wise Heart disease' w='33286' x='1071' y='8556' />
+        <zone h='40444' id='14' name='General Health vs Heart Disease' w='42429' x='30500' y='5333' />
+        <zone h='31556' id='15' name='Physical activity vs heart disease' w='40571' x='58000' y='12444' />
+        <zone h='7111' id='16' name='Physical activity vs heart disease' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type-v2='color' w='10000' x='46571' y='12444' />
+        <zone h='44444' id='17' name='Age and BMI vs Heart disease' w='46643' x='6286' y='47444' />
+        <zone h='39222' id='18' name='People got stroke suffering from' w='42143' x='56286' y='47667' />
+        <zone h='30444' id='19' name='People got stroke suffering from' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]' type-v2='color' w='10000' x='44857' y='55333' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1'>&lt;Sheet Name&gt;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1650' minheight='1650' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='27' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='26' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone h='5556' id='10' type-v2='title' w='98858' x='571' y='889'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40444' id='14' is-fixed='true' name='General Health vs Heart Disease' w='42429' x='30500' y='5333'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39111' id='13' is-fixed='true' name='Race wise Heart disease' w='33286' x='1071' y='8556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='31556' id='15' is-fixed='true' name='Physical activity vs heart disease' w='40571' x='58000' y='12444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7111' id='16' name='Physical activity vs heart disease' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type-v2='color' w='10000' x='46571' y='12444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='44444' id='17' is-fixed='true' name='Age and BMI vs Heart disease' w='46643' x='6286' y='47444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39222' id='18' is-fixed='true' name='People got stroke suffering from' w='42143' x='56286' y='47667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='30444' id='19' name='People got stroke suffering from' pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]' type-v2='color' w='10000' x='44857' y='55333'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{9DCA084E-B0B8-4788-B069-AF383D615513}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0a0a0a' fontname='Montserrat,Montserrat Fallback' fontsize='19'>Heart Disease Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='764' maxwidth='916' minheight='764' minwidth='916' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97906' id='1' param='vert' removable='false' type-v2='layout-flow' w='98254' x='873' y='1047'>
+            <zone h='4712' id='3' type-v2='title' w='98254' x='873' y='1047' />
+            <zone h='13220' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98254' x='873' y='5759' />
+            <zone h='79974' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98254' x='873' y='18979'>
+              <flipboard active-id='8' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='Gender wise Heart Disease' captured-sheet='Gender wise Heart Disease' id='1' />
+                  <story-point caption='Age wise Heart Disease' captured-sheet='Age wise Heart Disease' id='2' />
+                  <story-point caption='People Suffering from Diabetic and Stroke' captured-sheet='People Suffering from Diabetic and Stroke' id='3' />
+                  <story-point caption=' Impact of Smoking and alcohol drinking on heart disease' captured-sheet='Impact of Smoking and alcohol drinking on heart disease' id='4' />
+                  <story-point caption='Other Diseases vs Stroke&#10;&#10;' captured-sheet='Other Diseases vs Stroke' id='5' />
+                  <story-point caption='Race wise Heart disease' captured-sheet='Race wise Heart disease' id='6' />
+                  <story-point caption='General Health vs Heart Disease' captured-sheet='General Health vs Heart Disease' id='7' />
+                  <story-point caption='Physical activity vs heart disease' captured-sheet='Physical activity vs heart disease' id='8' />
+                  <story-point caption='Age and BMI vs Heart disease' captured-sheet='Age and BMI vs Heart disease' id='9' />
+                  <story-point caption='People got stroke suffering from Diabetes and Heart disease&#10;&#10;' captured-sheet='People got stroke suffering from' id='10' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{7B264F27-46DF-411A-9443-F0279F9A0BD8}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Gender wise Heart Disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DBBDF724-A411-4028-9C38-C0D9EBB79163}' />
+    </window>
+    <window class='worksheet' name='Age wise Heart Disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B2CD1524-3327-4439-B38F-47A5C266D2A2}' />
+    </window>
+    <window class='worksheet' name='People Suffering from Diabetic and Stroke'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Stroke:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B57A054A-5871-4DD2-BAF9-5024819714F0}' />
+    </window>
+    <window class='worksheet' name='Impact of Smoking and alcohol drinking on heart disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B814A67C-795D-4321-A48C-DAA279D76CD4}' />
+    </window>
+    <window class='worksheet' name='Other Diseases vs Stroke'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Diabetic:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{46A3B0DF-AEBB-4D63-97E0-7D7E483402F9}' />
+    </window>
+    <window class='worksheet' name='Race wise Heart disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:Race:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[pcto:cnt:heart_new2_00B445B99B1047D4A058BC3118B501C2:qk:1]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A37911DD-53AC-4A13-AC23-FF16726D52B7}' />
+    </window>
+    <window class='worksheet' name='General Health vs Heart Disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:GenHealth:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{88C60CC1-DEDB-4490-AF2F-B035748840EC}' />
+    </window>
+    <window class='worksheet' name='Physical activity vs heart disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:HeartDisease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F80F93B4-75AE-435F-8FA3-52410CCF366A}' />
+    </window>
+    <window class='worksheet' name='Age and BMI vs Heart disease'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[sum:BMI:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E43BC67A-9DE1-45A7-8AF2-06BE1C2A0DDE}' />
+    </window>
+    <window class='worksheet' name='People got stroke suffering from'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yuiv531e28fle1b2pxv218h4iyn].[none:AgeCategory:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ED536CD2-24E0-4AA8-B973-D3B19417395F}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Heart Disease Analysis Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Age wise Heart Disease'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Gender wise Heart Disease'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Impact of Smoking and alcohol drinking on heart disease' />
+        <viewpoint name='Other Diseases vs Stroke'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='People Suffering from Diabetic and Stroke' />
+      </viewpoints>
+      <active id='10' />
+      <simple-id uuid='{BC7B45A2-4ACB-4289-B302-F69A934F017E}' />
+    </window>
+    <window class='worksheet' name='Heart Disease Analysis Dashboard2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77EC0290-3BAB-4D5C-B021-3D81A5586859}' />
+    </window>
+    <window class='dashboard' name='Heart Disease Analysis Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Age and BMI vs Heart disease' />
+        <viewpoint name='General Health vs Heart Disease' />
+        <viewpoint name='People got stroke suffering from'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Physical activity vs heart disease'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Race wise Heart disease'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{13F961C4-D88A-4ABD-9894-1CF0DB30C988}' />
+    </window>
+    <window class='dashboard' name='Story 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{1E56FB73-C877-4607-B9A8-0E67E45DCE62}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Heart Disease Analysis Dashboard 1' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Story 1' width='192'>
+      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
+      B5+4hbjqwCARAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+  <workbook-optimizer>
+    <rule-config>
+      <rule ignored='true' ruleID='5' />
+      <rule ignored='true' ruleID='6' />
+      <rule ignored='true' ruleID='16' />
+    </rule-config>
+  </workbook-optimizer>
+</workbook>
