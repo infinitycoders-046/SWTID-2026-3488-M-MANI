@@ -26,7 +26,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Superstore' name='excel-direct.06igjfv1npdpm71ek42vv0sg15wn'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/LENOVO/Downloads/Superstore.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/SWTID-2026-3488 - Heart Disease Analysis/Assignment/SWUID2026202787 - PALAGIRI NIRANJAN/Superstore.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation type='collection'>
@@ -546,7 +546,7 @@
       <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
       <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Postal Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
       <column datatype='real' name='[Profit]' role='measure' type='quantitative' />
-      <column datatype='integer' name='[Quantity (bin)]' role='dimension' type='quantitative'>
+      <column aggregation='None' datatype='integer' name='[Quantity (bin)]' role='dimension' type='quantitative'>
         <calculation class='bin' decimals='0' formula='[Quantity]' peg='0' size='1.77' />
       </column>
       <column datatype='integer' name='[Quantity]' role='measure' type='quantitative' />
@@ -985,7 +985,7 @@
             <datasource caption='Orders+ (Superstore)' name='federated.1eilt5p1kj930p13vbfyl1d55dus' />
           </datasources>
           <datasource-dependencies datasource='federated.1eilt5p1kj930p13vbfyl1d55dus'>
-            <column datatype='integer' name='[Quantity (bin)]' role='dimension' type='quantitative'>
+            <column aggregation='None' datatype='integer' name='[Quantity (bin)]' role='dimension' type='quantitative'>
               <calculation class='bin' decimals='0' formula='[Quantity]' peg='0' size='1.77' />
             </column>
             <column datatype='integer' name='[Quantity]' role='measure' type='quantitative' />
@@ -1473,8 +1473,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='1200' minheight='1200' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='28' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='27' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='30' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='29' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
                 <zone h='6250' id='9' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
@@ -1564,8 +1564,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='950' minheight='950' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='24' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='27' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='26' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
                 <zone h='6250' id='7' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
@@ -1646,8 +1646,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='950' minheight='950' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='22' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='21' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='24' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='23' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
                 <zone h='6250' id='7' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
@@ -1727,8 +1727,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='700' minheight='700' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='18' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='21' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='20' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
                 <zone h='6250' id='7' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
@@ -1799,8 +1799,8 @@
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='700' minheight='700' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='18' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='17' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='20' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='19' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
                 <zone h='6250' id='9' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
@@ -2356,11 +2356,7 @@
           </highlight>
         </viewpoint>
         <viewpoint name='Box plot' />
-        <viewpoint name='Gantt chart'>
-          <highlight field='[federated.1eilt5p1kj930p13vbfyl1d55dus].[avg:Calculation_1054445816373248:qk]' type='size'>
-            <bucket-selection />
-          </highlight>
-        </viewpoint>
+        <viewpoint name='Gantt chart' />
       </viewpoints>
       <active id='-1' />
       <simple-id uuid='{C1B23E4C-C9B5-4887-BE07-FB0CAA4FA735}' />
@@ -2373,42 +2369,6 @@
         </viewpoint>
         <viewpoint name='Line  chart'>
           <zoom type='entire-view' />
-          <selection-collection>
-            <tuple-selection>
-              <tuple-reference>
-                <tuple-descriptor>
-                  <pane-descriptor>
-                    <x-fields>
-                      <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[tmn:Ship Date:qk]</field>
-                    </x-fields>
-                    <y-fields>
-                      <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[Multiple Values]</field>
-                    </y-fields>
-                  </pane-descriptor>
-                  <columns>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[tmn:Ship Date:qk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[fPIL:sum:Profit:qk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[fPIL:sum:Sales:qk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[fPIU:sum:Profit:qk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[fPIU:sum:Sales:qk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[none:Forecast Indicator:nk]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[:Measure Names]</field>
-                    <field>[federated.1eilt5p1kj930p13vbfyl1d55dus].[Multiple Values]</field>
-                  </columns>
-                </tuple-descriptor>
-                <tuple>
-                  <value>#2017-08-01 00:00:00#</value>
-                  <value>%null%</value>
-                  <value>%null%</value>
-                  <value>%null%</value>
-                  <value>%null%</value>
-                  <value>&quot;Actual&quot;</value>
-                  <value>&quot;[federated.1eilt5p1kj930p13vbfyl1d55dus].[fVal:sum:Sales:qk]&quot;</value>
-                  <value>63760.01999999996</value>
-                </tuple>
-              </tuple-reference>
-            </tuple-selection>
-          </selection-collection>
           <highlight field='[federated.1eilt5p1kj930p13vbfyl1d55dus].[:Measure Names]&#10;[federated.1eilt5p1kj930p13vbfyl1d55dus].[none:Forecast Indicator:nk]'>
             <bucket-selection />
           </highlight>
